@@ -8,7 +8,8 @@ Ce document récapitule l'ensemble des scripts réalisés (`hello.py`, `Jlog01.p
 
 * **Objectif :** Demander deux nombres à l'utilisateur pour calculer leur somme et leur puissance en boucle.
 * **Commandes et fonctions :**
-  * `while condition:` : Répète les instructions tant que la réponse est `"oui"`.
+  * `reponse = "oui"` : Crée et initialise la variable `reponse` pour pouvoir entrer dans la boucle.
+  * `while reponse == "oui":` : Répète les instructions tant que la variable `reponse` est égale à `"oui"`.
   * `input("message")` : Demande une saisie clavier à l'utilisateur.
   * `float(...)` : Convertit le texte saisi en nombre décimal.
   * `print(f"...")` : Affiche un message formaté (f-string) avec les variables intégrées.
@@ -22,6 +23,8 @@ Ce document récapitule l'ensemble des scripts réalisés (`hello.py`, `Jlog01.p
 * **Objectif :** Enregistrer le nom d'un utilisateur ainsi que la date et l'heure de connexion dans un fichier texte.
 * **Commandes et fonctions :**
   * `from datetime import datetime` : Importe la classe `datetime` pour gérer la date et l'heure.
+  * `reponse = "oui"` : Initialise la variable de contrôle de la boucle.
+  * `while reponse == "oui":` : Boucle permettant d'enregistrer plusieurs connexions à la suite.
   * `datetime.now()` : Récupère la date et l'heure actuelles exactes de l'ordinateur.
   * `.strftime('%Y-%m-%d %H:%M:%S')` : Formate la date et l'heure (`Année-Mois-Jour Heure:Minute:Seconde`).
   * `open("log.txt", "a", encoding="utf8")` : Ouvre (ou crée) le fichier en mode ajout (`"a"`) avec gestion des accents (`utf8`).
@@ -36,6 +39,7 @@ Ce document récapitule l'ensemble des scripts réalisés (`hello.py`, `Jlog01.p
 * **Objectif :** Générer automatiquement une page web HTML contenant l'historique des connexions et l'ouvrir dans le navigateur.
 * **Commandes et fonctions :**
   * `import webbrowser` : Importe le module permettant de contrôler le navigateur web.
+  * `reponse = "oui"` : Initialise la condition de départ de la boucle.
   * `open("loge.html", "w", encoding="utf8")` : Crée le fichier web `loge.html` en écriture.
   * `fi.write("<html><head><meta charset='utf-8'></head><body>\n")` : Écrit la structure de base d'une page HTML5.
   * `webbrowser.open("loge.html")` : Ouvre automatiquement le fichier HTML généré dans le navigateur par défaut.
@@ -46,6 +50,7 @@ Ce document récapitule l'ensemble des scripts réalisés (`hello.py`, `Jlog01.p
 
 * **Objectif :** Analyser un texte saisi pour détecter la présence d'un caractère suspect (`€`) et rediriger vers le site gouvernemental de cybersécurité.
 * **Commandes et fonctions :**
+  * `reponse = "oui"` : Initialise la boucle d'analyse de texte.
   * `if "€" in texte.lower():` : Condition vérifiant si le symbole `"€"` est présent dans le texte.
   * `in` : Opérateur d'appartenance qui recherche une sous-chaîne dans un texte.
   * `else:` : Bloc exécuté si la condition du `if` est fausse.
@@ -57,6 +62,8 @@ Ce document récapitule l'ensemble des scripts réalisés (`hello.py`, `Jlog01.p
 
 | Commande / Fonction | Rôle principal |
 | :--- | :--- |
+| `variable = valeur` (ex: `reponse = "oui"`) | Créer une variable et lui affecter une valeur |
+| `==` | Comparer deux valeurs (tester l'égalité) |
 | `import` / `from ... import` | Charger des modules externes (`datetime`, `webbrowser`) |
 | `#` | Écrire un commentaire ignoré par Python |
 | `print()` | Afficher un résultat ou un message dans la console |
